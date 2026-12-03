@@ -59,7 +59,7 @@ details.sm{border:1px solid #333;border-radius:14px;background:#1b1b1b}details.s
 <div class="track" id="track"></div><div class="feed" id="feed"></div><div class="ov" id="ov"></div>
 <nav class="nav" id="nav"><button id="t1">النهارده</button><button id="t3">تعلّم</button><button id="t4">أفكار</button><button id="t2">ناس</button><button id="t5">محفوظات</button></nav>
 </div>
-<script src="data.js"></script><script src="learn.js"></script><script src="learning.js"></script><script src="ideas.js"></script><script src="topics.js"></script><script>
+<script>["data.js","learn.js","learning.js","ideas.js","topics.js"].forEach(f=>document.write('<script src="'+f+'?v='+Math.floor(Date.now()/120000)+'"><\/script>'))</script><script>
 const F=[["all","الكل"],["ai","AI"],["biz","بيزنس"],["inv","استثمار"],["ent","ريادة أعمال"],["mkt","تسويق"],["brand","براندنج"],["glob","براندات عالمية"]];let cur="all",di=0;
 const tr=document.getElementById("track"),bars=document.getElementById("bars"),chips=document.getElementById("chips"),dayEl=document.getElementById("days");
 function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
