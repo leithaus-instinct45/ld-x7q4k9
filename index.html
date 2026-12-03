@@ -1,0 +1,70 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Leithaus Daily</title>
+<style>
+:root{--night:#0A0A0A;--flame:#FD361B;--sun:#FE9003;--crim:#9C1112;--ember:#4A0607;--snow:#F4EFEA}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#000}
+body{font-family:'Alexandria','Noto Sans Arabic',system-ui,sans-serif;color:var(--snow);display:flex;justify-content:center}
+.app{width:100%;max-width:460px;height:100dvh;background:var(--night);position:relative;display:flex;flex-direction:column;overflow:hidden}
+.app:before{content:"";position:absolute;inset:0;background:radial-gradient(120% 60% at 100% -10%,rgba(253,54,27,.28),transparent 60%),radial-gradient(80% 40% at 0% 110%,rgba(156,17,18,.35),transparent 70%);pointer-events:none}
+header{position:relative;z-index:2;padding:16px 18px 6px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;font-size:19px;letter-spacing:.2px;direction:ltr}
+.brand b{color:var(--flame)}.brand i{font-style:normal;font-weight:300;opacity:.7;font-size:15px}
+.sun{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--sun),var(--flame));box-shadow:0 0 14px var(--flame);display:inline-block;margin-inline-end:8px}
+.date{font-size:12px;opacity:.65}
+.days{position:relative;z-index:2;display:flex;gap:8px;padding:6px 18px;overflow-x:auto;scrollbar-width:none}
+.day{flex:0 0 auto;text-align:center;padding:6px 12px;border-radius:14px;border:1px solid #2a2a2a;font-size:11px;opacity:.55}
+.day b{display:block;font-size:16px;font-weight:700}
+.day.on{opacity:1;border-color:var(--flame);background:rgba(253,54,27,.12)}
+.chips{position:relative;z-index:2;display:flex;gap:8px;padding:8px 18px;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}.chip{flex:0 0 auto;white-space:nowrap}.pub{margin-inline-start:10px;color:var(--sun);opacity:1}.day.soon{border-style:dashed;font-size:10px;opacity:.35}.src{display:flex;gap:10px;justify-content:flex-end;direction:ltr}
+.chip{padding:7px 15px;border-radius:99px;border:1px solid #333;font-size:13px;background:transparent;color:var(--snow);font-family:inherit;cursor:pointer}
+.chip.on{background:var(--flame);border-color:var(--flame);font-weight:700}
+.bars{position:relative;z-index:2;display:flex;gap:4px;padding:4px 18px 8px}
+.bar{flex:1;height:3px;border-radius:3px;background:#333;overflow:hidden}.bar.on{background:var(--flame)}.bar.done{background:#888}
+.track{position:relative;z-index:1;flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;direction:rtl;padding-bottom:14px}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 88%;scroll-snap-align:center;margin:0 6px;border-radius:26px;overflow:hidden;position:relative;background:#141414;display:flex;flex-direction:column;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.track .card:first-child{margin-right:18px}.track .card:last-child{margin-left:18px}
+.img{flex:1 1 55%;min-height:0;background-size:cover;background-position:center;position:relative}
+.img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,0) 35%,#141414 100%)}
+.tag{position:absolute;top:14px;right:14px;z-index:2;background:var(--flame);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px}
+.num{position:absolute;top:14px;left:14px;z-index:2;font-size:12px;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:99px;direction:ltr}
+.body{padding:4px 20px 16px;display:flex;flex-direction:column;gap:9px}
+h2{font-size:19px;line-height:1.55;font-weight:700}
+.src{font-size:12px;opacity:.7}
+.btn{display:block;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--flame),var(--sun));padding:13px;border-radius:16px;font-weight:700;font-size:15px}
+.tip{font-size:13.5px;line-height:1.7;background:rgba(254,144,3,.1);border-inline-start:3px solid var(--sun);padding:8px 12px;border-radius:10px}.tip b{color:var(--sun)}
+.tabs{position:relative;z-index:2;display:flex;gap:8px;padding:4px 18px}.tab{flex:1;padding:9px 4px;border-radius:12px;border:1px solid #333;background:transparent;color:var(--snow);font-family:inherit;font-size:12px;font-weight:700;cursor:pointer}.tab.on{background:var(--flame);border-color:var(--flame)}
+.ph{flex:0 0 170px;width:170px;height:170px;border-radius:50%;align-self:center;border:3px solid var(--flame);box-shadow:0 0 24px rgba(253,54,27,.35);background-size:cover;background-position:center 10%}.cr{font-size:10px;opacity:.45;text-align:center;margin-top:-4px}.lg{flex:0 0 180px;height:180px;border-radius:18px;background-size:cover;background-position:center;background-color:#fff}.dh{font-size:12px;color:var(--sun);margin-top:4px}.lc{overflow-y:auto;padding:18px 18px 22px;gap:11px;display:flex;flex-direction:column;background:linear-gradient(180deg,#1b0c0a,#141414 40%)}.lc::-webkit-scrollbar{display:none}.nm{font-size:22px;font-weight:800;direction:ltr;text-align:right}.og{font-size:12px;opacity:.75;direction:ltr;text-align:right}.og i{font-style:normal;color:var(--sun)}.old{display:inline-block;background:#444;color:#fff;font-size:11px;padding:2px 9px;border-radius:99px;margin-inline-start:8px}.ttl{font-size:13px;opacity:.65;direction:ltr;text-align:right}.idea{font-size:15px;line-height:1.75}.lb{font-size:13.5px;line-height:1.7;background:rgba(254,144,3,.1);border-inline-start:3px solid var(--sun);padding:8px 12px;border-radius:10px}.lb b{color:var(--sun);display:block}.lb.u{background:rgba(253,54,27,.12);border-color:var(--flame)}.lb.u b{color:var(--flame)}
+.card{overflow-y:auto;scrollbar-width:none}.card::-webkit-scrollbar{display:none}.img{min-height:190px}
+details.sm{border:1px solid #333;border-radius:14px;background:#1b1b1b}details.sm summary{cursor:pointer;padding:11px 14px;font-weight:700;font-size:14px;color:var(--sun);list-style:none}details.sm summary::-webkit-details-marker{display:none}details.sm summary:after{content:" ▾"}details.sm[open] summary:after{content:" ▴"}
+.smb{padding:2px 14px 14px;display:flex;flex-direction:column;gap:10px}.smb p{font-size:14px;line-height:1.85}.smb h4{font-size:13px;color:var(--flame);margin-top:6px}.kp{border-inline-start:2px solid #444;padding:2px 10px;display:flex;flex-direction:column;gap:4px}.kp .en{direction:ltr;text-align:left;font-size:12.5px;font-weight:700;line-height:1.5;opacity:.95}.kp .ar{font-size:13.5px;line-height:1.75;opacity:.85}.nt{font-size:12px;background:rgba(254,144,3,.12);padding:6px 10px;border-radius:8px}.sl{font-size:12px;opacity:.7;display:flex;flex-direction:column;gap:3px}.sl a{color:var(--sun);direction:ltr;word-break:break-all}
+.hint{position:relative;z-index:2;text-align:center;font-size:11px;opacity:.4;padding-bottom:10px}
+</style></head><body><div class="app">
+<header><div class="brand"><span class="sun"></span>Leithaus <b>Daily</b> <i>/ أخبارك</i></div><div class="date" id="dt">الخميس ٣ ديسمبر ٢٠٢٦</div></header>
+<div class="tabs"><button class="tab on" id="t1">الأخبار</button><button class="tab" id="t2">ناس نتعلم منهم</button><button class="tab" id="t3">نتعلم إيه</button></div><div class="days" id="days"></div>
+<div class="chips" id="chips"></div>
+<div class="bars" id="bars"></div>
+<div class="track" id="track"></div>
+<div class="hint">اسحب يمين ويسار ← الأرشيف فوق، الفلتر تحت اليوم</div>
+</div>
+<script src="data.js"></script><script src="learn.js"></script><script src="learning.js"></script><script>
+const F=[["all","الكل"],["ai","AI"],["biz","بيزنس"],["inv","استثمار"],["ent","ريادة أعمال"],["mkt","تسويق"],["brand","براندنج"],["glob","براندات عالمية"]];let cur="all",di=0;
+const tr=document.getElementById("track"),bars=document.getElementById("bars"),chips=document.getElementById("chips"),dayEl=document.getElementById("days");
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function paras(t){const ss=t.split(/(?<=[.؟!])\s+/);const out=[];for(let i=0;i<ss.length;i+=2)out.push(ss.slice(i,i+2).join(" "));return out}
+function sm(m,src,date,url){if(!m)return"";return `<details class="sm"><summary>الملخص الكامل</summary><div class="smb">${m.note?`<div class="nt">ملاحظة: ${esc(m.note)}</div>`:""}${paras(m.ar).map(p=>`<p>${esc(p)}</p>`).join("")}<h4>النقاط المهمة / Key points</h4>${m.kp.map(k=>`<div class="kp"><div class="en">${esc(k[0])}</div><div class="ar">${esc(k[1])}</div></div>`).join("")}<div class="sl"><span>المصدر: ${esc(src)}${date?" · "+esc(date):""}</span><a href="${url}" target="_blank">${esc(url)}</a></div></div></details>`}
+let mode=1;
+function setMode(m){mode=m;document.getElementById("t1").className="tab"+(m==1?" on":"");document.getElementById("t2").className="tab"+(m==2?" on":"");document.getElementById("t3").className="tab"+(m==3?" on":"");[dayEl,chips,bars].forEach(e=>e.style.display=m==1?"":"none");if(m==1){days();render()}else if(m==2)renderL();else renderC()}
+function renderC(){document.getElementById("dt").textContent="نتعلم إيه";tr.innerHTML=LEARNING.map(g=>g.items.map(x=>`<div class="card lc"><div class="lg" style="background-image:url(${x.img})"></div><div class="og"><i>${x.k}</i><span class="pub">${g.label}</span></div><div class="nm" style="font-size:19px">${x.t}</div><div class="og">${x.o}</div><div class="idea">${x.s}</div><a class="btn" href="${x.u}" target="_blank">افتح</a></div>`).join("")).join("");tr.scrollLeft=0}
+function renderL(){document.getElementById("dt").textContent="ناس نتعلم منهم";tr.innerHTML=LEARN.map((x,i)=>`<div class="card lc"><div class="ph" style="background-image:url(${x.p})"></div><div class="cr">${x.cr}</div><div class="nm">${x.n}</div><div class="og">${x.o}<span class="pub">${x.d}</span>${x.old?`<span class="old">أقدم من شهرين</span>`:""}</div><div class="ttl">${x.t}</div><div class="idea">${x.i}</div><div class="lb"><b>اللي نتعلمه</b>${x.l}</div><div class="lb u"><b>إزاي نستخدمه</b>${x.s}</div>${sm(x.sm,x.o,x.d,x.u)}<a class="btn" href="${x.u}" target="_blank">اقرا المصدر</a></div>`).join("");tr.scrollLeft=0}
+document.getElementById("t1").onclick=()=>setMode(1);document.getElementById("t2").onclick=()=>setMode(2);document.getElementById("t3").onclick=()=>setMode(3);
+function render(){const day=DAYS[di];const L=day.stories.filter(x=>cur=="all"||x[0]==cur);
+document.getElementById("dt").textContent=day.label;
+chips.innerHTML=F.map(f=>`<button class="chip ${f[0]==cur?"on":""}" data-f="${f[0]}">${f[1]}</button>`).join("");
+tr.innerHTML=L.map((x,i)=>`<div class="card"><div class="img" style="background-image:url(${x[4]})"><span class="tag">${x[1]}</span><span class="num">${i+1} / ${L.length}</span></div><div class="body"><h2>${x[2]}</h2><div class="src"><span>${x[3]}</span>${x[6]?`<span class="pub">نُشر ${x[6]}</span>`:""}</div>${x[7]?`<div class="tip"><b>إزاي تستفيد منه:</b> ${x[7]}</div>`:""}${sm(x[8],x[3],x[6],x[5])}<a class="btn" href="${x[5]}" target="_blank">اقرا الخبر</a></div></div>`).join("");
+bars.innerHTML=L.map(()=>'<div class="bar"></div>').join("");tr.scrollLeft=0;prog();
+chips.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cur=b.dataset.f;render()})}
+function days(){dayEl.innerHTML=DAYS.map((d,i)=>`<div class="day ${i==di?"on":""}" data-i="${i}"><b>${d.num}</b>${d.name}</div>`).join("")+'<div class="day soon"><b>·</b>الأرشيف بيتبني</div>';dayEl.querySelectorAll(".day[data-i]").forEach(e=>e.onclick=()=>{di=+e.dataset.i;days();render()})}
+function prog(){if(!tr.firstElementChild)return;const w=tr.firstElementChild.getBoundingClientRect().width+12;const i=Math.round(Math.abs(tr.scrollLeft)/w);[...bars.children].forEach((b,j)=>{b.className="bar "+(j<i?"done":j==i?"on":"")})}
+tr.addEventListener("scroll",prog);days();render();
+</script></body></html>
