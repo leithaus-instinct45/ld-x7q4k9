@@ -1,0 +1,20 @@
+window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
+window.LIB=[
+{tp:"ai",k:"فيديو · يوتيوب",t:"Intro to Large Language Models",o:"Andrej Karpathy",img:"y1.jpg",u:"https://www.youtube.com/watch?v=zjkBMFhNj_g",s:"محاضرة ساعة بتشرح إيه هو الـ LLM من الأساس. أحسن بداية لو عايز تفهم اللي تحت الغطا."},
+{tp:"ai",k:"كورس · مجاني",t:"Google AI Essentials",o:"Google",src:"grow.google",u:"https://grow.google/ai-essentials/",s:"أساسيات الـ AI وكتابة الـ prompts من جوجل. الصفحة بتوضح تفاصيل الشهادة والتسجيل."},
+{tp:"ai",k:"دليل · مجاني",t:"Prompt engineering overview",o:"Anthropic (Claude docs)",src:"platform.claude.com",u:"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",s:"الدليل الرسمي لكتابة prompts أحسن. مفيد لشغلك مع Claude مباشرة."},
+{tp:"ai",k:"كورس · مجاني",t:"Lead AI Adoption",o:"OpenAI Academy",img:"c1.jpg",u:"https://academy.openai.com/",s:"بيحولك مبادرة AI في شركتك لـ roadmap ومسودة استراتيجية. أنسب واحد ليك ولعملائك."},
+{tp:"ai",k:"كورس · مجاني",t:"AI Fluency",o:"Claude Academy",img:"c2.jpg",u:"https://academy.claude.com/",s:"أساس صح عن اللي الـ LLMs تقدر وماتقدرش تعمله."},
+{tp:"ai",k:"كورس · ساعة · مبتدئ",t:"Agent Harness Engineering",o:"DeepLearning.AI مع أندرو نج",img:"c3.jpg",u:"https://www.deeplearning.ai/courses/agent-harness-engineering",s:"تفهم الـ agent من جوه وتبني واحد. الفيديوهات مجانية، والشهادة والـ assignment بـ PRO حسب صفحة الكورس."},
+{tp:"brand",k:"فيديو · يوتيوب",t:"What is Branding? A deep dive with Marty Neumeier",o:"The Futur",img:"y2.jpg",u:"https://www.youtube.com/watch?v=dpZfNNYUZEc",s:"حوار مع مارتي نيومير مؤلف The Brand Gap عن يعني إيه براند بجد."},
+{tp:"brand",k:"فيديو · يوتيوب",t:"A Brand Is a Customer's Gut Feeling",o:"Marty Neumeier · The Marketing Meeting",img:"y3.jpg",u:"https://www.youtube.com/watch?v=lqQ0my5lTdk",s:"البراند هو إحساس العميل مش اللوجو. حوار تاني مع نيومير بزاوية مختلفة."},
+{tp:"brand",k:"يوتيوب",t:"Why Your Brand Is Forgettable",o:"The Futur",img:"c4.jpg",u:"https://thefutur.com/watch/brand-positioning-beyond-the-middle",s:"البراند اللي يرضي كل الناس مبيدّيش حد سبب يختاره. الـ positioning قبل الهوية البصرية."},
+{tp:"brand",k:"فيديو · يوتيوب",t:"How to Build a Brand People Pay More For",o:"Seth Godin · Behind the Brand",img:"y8.jpg",u:"https://www.youtube.com/watch?v=BPK_qzeH_yk",s:"سيث جودين عن بناء براند الناس تدفع فيه أكتر. مناسب لتسعير شغلك وعملائك."},
+{tp:"mkt",k:"فيديو · يوتيوب",t:"Alchemy: The Surprising Power of Ideas That Don't Make Sense",o:"Rory Sutherland",img:"y7.jpg",u:"https://www.youtube.com/watch?v=lhlS-Wds02M",s:"روري ساذرلاند عن إن القرارات مش دايمًا منطقية، وده بيغير إزاي تسوّق."},
+{tp:"mkt",k:"كورس · مجاني",t:"Content Marketing Certification",o:"HubSpot Academy",src:"academy.hubspot.com",u:"https://academy.hubspot.com/courses/content-marketing",s:"كورس صناعة محتوى منظم من HubSpot. مفيد لخطة محتوى Leithaus."},
+{tp:"ent",k:"فيديو · يوتيوب",t:"How to Start a Startup, Lecture 1",o:"Sam Altman, Dustin Moskovitz · YC",img:"y4.jpg",u:"https://www.youtube.com/watch?v=CBYhVcO4WgI",s:"أول محاضرة من سلسلة YC عن بدء ستارتب."},
+{tp:"ent",k:"مقال",t:"How to Get Startup Ideas",o:"Paul Graham",src:"paulgraham.com",u:"https://paulgraham.com/startupideas.html",s:"مقال بول جراهام الشهير عن إزاي تلاقي أفكار مشاريع. قراءة قصيرة."},
+{tp:"ent",k:"فيديو · TED",t:"How great leaders inspire action",o:"Simon Sinek",img:"y6.jpg",u:"https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action",s:"فكرة «ابدأ بـ ليه». مرتبطة مباشرة بهوية البراند والرسالة."},
+{tp:"inv",k:"فيديو · يوتيوب",t:"How The Economic Machine Works",o:"Ray Dalio",img:"y5.jpg",u:"https://www.youtube.com/watch?v=PHe0bXAIuk0",s:"شرح مبسط لإزاي الاقتصاد بيشتغل: ديون ودورات. أساس قبل أي قرار استثمار."},
+{tp:"inv",k:"خطابات · مجاني",t:"Berkshire Hathaway Shareholder Letters",o:"Warren Buffett",src:"berkshirehathaway.com",u:"https://www.berkshirehathaway.com/letters/letters.html",s:"كل خطابات المساهمين على موقع Berkshire الرسمي. اقرا أحدث خطاب الأول."}
+];
