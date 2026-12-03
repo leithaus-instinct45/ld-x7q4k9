@@ -51,6 +51,35 @@ details.sm{border:1px solid #333;border-radius:14px;background:#1b1b1b}details.s
 .feed>*{flex:none}.lcard{display:flex;flex-direction:column;gap:7px;background:#1b1b1b;border:1px solid #2e2e2e;border-radius:18px;overflow:hidden}.lcard .lth{height:150px;background-size:cover;background-position:center;background-color:#000}.lcard .lb2{padding:4px 14px 14px;display:flex;flex-direction:column;gap:8px}.lcard .k{font-size:11.5px;color:var(--sun)}.lcard .t{font-size:16px;font-weight:800;line-height:1.5;direction:ltr;text-align:right}.lcard .o{font-size:12px;opacity:.65;direction:ltr;text-align:right}.lcard .d{font-size:13.5px;line-height:1.75;opacity:.9}.act{display:flex;gap:8px}.act .go{flex:1}.sm2{flex:0 0 auto;background:#2a2a2a;border:1px solid #3a3a3a;border-radius:14px;color:var(--snow);font-family:inherit;font-size:13px;padding:0 14px;cursor:pointer}.sm2.on{background:rgba(254,144,3,.2);border-color:var(--sun);color:var(--sun)}.lcard.done{opacity:.55}
 .back{background:none;border:0;color:var(--sun);font-family:inherit;font-size:14px;text-align:right;padding:4px 2px;cursor:pointer}
 .ov{position:absolute;inset:0;z-index:10;background:var(--night);display:none;flex-direction:column;overflow-y:auto}.ov.show{display:flex}.ov .card{flex:none;margin:0 12px 16px;overflow:visible;box-shadow:none}.ov .back{padding:14px 16px 8px}
+
+.feed.on{display:flex}
+.it:hover,.tp:hover,.lcard:hover{border-color:#4a4a4a}
+.chip:hover{border-color:#555}
+@media(min-width:700px){
+.app{max-width:760px}
+.feed.on{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));grid-auto-rows:max-content;align-content:start;gap:12px}
+.feed.on>.fr,.feed.on>.sec,.feed.on>.todo,.feed.on>.endc,.feed.on>.back,.feed.on>.tp{grid-column:1/-1}
+.feed.on>.fr{align-self:start}
+.track .card{flex-basis:min(88%,560px)}
+h2{font-size:22px}
+header{padding:20px 26px 8px}
+.days,.chips,.bars{padding-inline:26px}
+.feed{padding:8px 22px 20px}
+.brand{font-size:21px}
+.date{font-size:13px}
+}
+@media(min-width:1100px){
+.app{max-width:1060px}
+.feed.on{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.ov .card{max-width:640px;margin-inline:auto}
+.track .card{flex-basis:min(88%,620px)}
+h2{font-size:24px}
+.lcard .lth{height:170px}
+.nav button{font-size:13px;padding:8px 2px}
+.chip{font-size:14px;padding:8px 17px}
+.day{padding:8px 16px}
+.it .th{flex-basis:76px;height:76px}
+}
 </style></head><body><div class="app">
 <header><div class="brand"><img class="lg2" src="logo-192.png" alt="Leithaus">Leithaus <b>Daily</b> <i>/ أخبارك</i></div><div class="date" id="dt">الخميس ٣ ديسمبر ٢٠٢٦</div></header>
 <div class="days" id="days"></div>
@@ -86,7 +115,7 @@ const ST=(()=>{try{return JSON.parse(localStorage.getItem("ld_state")||"{}")}cat
 function sv(){try{localStorage.setItem("ld_state",JSON.stringify(ST))}catch(e){}}
 const feed=document.getElementById("feed"),ov=document.getElementById("ov");
 const FIELDS={biz:"السوق",inv:"السوق",ai:"مجالك",ent:"مجالك",mkt:"مجالك",brand:"مجالك",glob:"مجالك"};
-function setMode(m){mode=m;ov.className="ov";[1,2,3,4,5].forEach(i=>document.getElementById("t"+i).className=m==i?"on":"");const swipe=(m==6||m==4);tr.style.display=swipe?"":"none";feed.style.display=swipe?"none":"flex";dayEl.style.display=m==1?"":"none";chips.style.display="none";bars.style.display="none";if(m==1){days();renderToday()}else if(m==2)renderPeople();else if(m==6)renderL();else if(m==3)renderTopics();else if(m==4)renderI();else renderSaved();if(!swipe)feed.scrollTop=0}
+function setMode(m){mode=m;ov.className="ov";[1,2,3,4,5].forEach(i=>document.getElementById("t"+i).className=m==i?"on":"");const swipe=(m==6||m==4);tr.style.display=swipe?"":"none";feed.classList.toggle("on",!swipe);dayEl.style.display=m==1?"":"none";chips.style.display="none";bars.style.display="none";if(m==1){days();renderToday()}else if(m==2)renderPeople();else if(m==6)renderL();else if(m==3)renderTopics();else if(m==4)renderI();else renderSaved();if(!swipe)feed.scrollTop=0}
 function days(){dayEl.innerHTML=DAYS.map((d,i)=>`<div class="day ${i==di?"on":""}" data-i="${i}"><b>${d.num}</b>${d.name}</div>`).join("");dayEl.querySelectorAll(".day[data-i]").forEach(e=>e.onclick=()=>{di=+e.dataset.i;days();renderToday()})}
 function item(x,i){return `<button class="it ${ST.read[x[5]]?"read":""}" data-i="${i}"><div class="th" style="background-image:url(${x[4]})"></div><div class="tx"><span class="tg">${x[1]}</span><br>${x[2]}<small>${x[3]}${x[6]?" · "+x[6]:""}</small></div></button>`}
 function openStory(x){ST.read[x[5]]=1;sv();ov.innerHTML=`<button class="back" id="bk">→ رجوع</button><div class="card"><div class="img" style="background-image:url(${x[4]})"><span class="tag">${x[1]}</span></div><div class="body"><h2>${x[2]}</h2><div class="src"><span>${x[3]}</span>${x[6]?`<span class="pub">نُشر ${x[6]}</span>`:""}</div>${x[7]?`<div class="tip"><b>إزاي تستفيد منه:</b> ${x[7]}</div>`:""}${sm(x[8],x[3],x[6],x[5])}<a class="btn" href="${x[5]}" target="_blank">اقرا الخبر</a><button class="sm2 ${ST.saved[x[5]]?"on":""}" id="sv" style="padding:11px">${ST.saved[x[5]]?"★ محفوظ":"☆ احفظ"}</button></div></div>`;ov.className="ov show";ov.scrollTop=0;document.getElementById("bk").onclick=()=>{ov.className="ov";renderToday()};document.getElementById("sv").onclick=e=>{if(ST.saved[x[5]])delete ST.saved[x[5]];else ST.saved[x[5]]={t:x[2],k:"خبر",u:x[5],s:x[3]};sv();e.target.className="sm2"+(ST.saved[x[5]]?" on":"");e.target.textContent=ST.saved[x[5]]?"★ محفوظ":"☆ احفظ"}}
