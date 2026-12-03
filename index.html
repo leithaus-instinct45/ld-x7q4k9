@@ -42,7 +42,7 @@ details.sm{border:1px solid #333;border-radius:14px;background:#1b1b1b}details.s
 
 .feed{position:relative;z-index:1;flex:1;overflow-y:auto;padding:6px 16px 18px;display:none;flex-direction:column;gap:10px;scrollbar-width:none}.feed::-webkit-scrollbar{display:none}
 .nav{position:relative;z-index:3;display:flex;background:#141414;border-top:1px solid #2a2a2a;padding:6px 4px calc(8px + env(safe-area-inset-bottom))}.nav button{flex:1;background:none;border:0;color:#888;font-family:inherit;font-size:11.5px;padding:6px 2px;cursor:pointer}.nav button.on{color:var(--flame);font-weight:800}.nav button:before{content:"●";display:block;font-size:13px;margin-bottom:2px}
-.sec{font-size:12px;color:var(--sun);margin:8px 2px 0;letter-spacing:.4px}
+.tg{display:inline-block;background:var(--flame);color:#fff;font-size:10.5px;font-weight:700;padding:2px 9px;border-radius:99px;margin-bottom:5px}.fr{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:none;padding:2px 0 4px}.fr::-webkit-scrollbar{display:none}.sec{font-size:12px;color:var(--sun);margin:8px 2px 0;letter-spacing:.4px}
 .it{display:flex;gap:11px;align-items:center;background:#1b1b1b;border:1px solid #2e2e2e;border-radius:16px;padding:10px;cursor:pointer;text-align:right;color:var(--snow);font-family:inherit;width:100%}.it.read{opacity:.5}.it .th{flex:0 0 64px;height:64px;border-radius:11px;background-size:cover;background-position:center;background-color:#000}.it .tx{flex:1;font-size:13.5px;line-height:1.6;font-weight:700}.it .tx small{display:block;font-weight:400;opacity:.6;font-size:11.5px;direction:ltr;text-align:right}
 .todo{background:linear-gradient(135deg,rgba(253,54,27,.22),rgba(254,144,3,.12));border:1px solid rgba(253,54,27,.5);border-radius:16px;padding:13px 14px;font-size:14px;line-height:1.7}.todo b{color:var(--sun);display:block;font-size:12px}
 .endc{text-align:center;padding:16px;border:1px dashed #555;border-radius:16px;font-size:14px;line-height:1.8;margin:10px 0 4px}.endc b{color:var(--sun)}
@@ -57,9 +57,9 @@ details.sm{border:1px solid #333;border-radius:14px;background:#1b1b1b}details.s
 <div class="chips" id="chips"></div>
 <div class="bars" id="bars"></div>
 <div class="track" id="track"></div><div class="feed" id="feed"></div><div class="ov" id="ov"></div>
-<nav class="nav" id="nav"><button id="t1">النهارده</button><button id="t3">تعلّم</button><button id="t4">أفكار</button><button id="t2">ناس</button><button id="t5">محفوظات</button></nav>
+<nav class="nav" id="nav"><button id="t1">الأخبار</button><button id="t3">تعلّم</button><button id="t4">أفكار</button><button id="t2">ناس</button><button id="t5">محفوظات</button></nav>
 </div>
-<script>["data.js","learn.js","learning.js","ideas.js","topics.js"].forEach(f=>document.write('<script src="'+f+'?v='+Math.floor(Date.now()/120000)+'"><\/script>'))</script><script>
+<script>["data.js","learn.js","learning.js","ideas.js","topics.js","people.js"].forEach(f=>document.write('<script src="'+f+'?v='+Math.floor(Date.now()/120000)+'"><\/script>'))</script><script>
 const F=[["all","الكل"],["ai","AI"],["biz","بيزنس"],["inv","استثمار"],["ent","ريادة أعمال"],["mkt","تسويق"],["brand","براندنج"],["glob","براندات عالمية"]];let cur="all",di=0;
 const tr=document.getElementById("track"),bars=document.getElementById("bars"),chips=document.getElementById("chips"),dayEl=document.getElementById("days");
 function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
@@ -86,16 +86,18 @@ const ST=(()=>{try{return JSON.parse(localStorage.getItem("ld_state")||"{}")}cat
 function sv(){try{localStorage.setItem("ld_state",JSON.stringify(ST))}catch(e){}}
 const feed=document.getElementById("feed"),ov=document.getElementById("ov");
 const FIELDS={biz:"السوق",inv:"السوق",ai:"مجالك",ent:"مجالك",mkt:"مجالك",brand:"مجالك",glob:"مجالك"};
-function setMode(m){mode=m;ov.className="ov";[1,2,3,4,5].forEach(i=>document.getElementById("t"+i).className=m==i?"on":"");const swipe=(m==2||m==4);tr.style.display=swipe?"":"none";feed.style.display=swipe?"none":"flex";dayEl.style.display=m==1?"":"none";chips.style.display="none";bars.style.display="none";if(m==1){days();renderToday()}else if(m==2)renderL();else if(m==3)renderTopics();else if(m==4)renderI();else renderSaved();if(!swipe)feed.scrollTop=0}
+function setMode(m){mode=m;ov.className="ov";[1,2,3,4,5].forEach(i=>document.getElementById("t"+i).className=m==i?"on":"");const swipe=(m==6||m==4);tr.style.display=swipe?"":"none";feed.style.display=swipe?"none":"flex";dayEl.style.display=m==1?"":"none";chips.style.display="none";bars.style.display="none";if(m==1){days();renderToday()}else if(m==2)renderPeople();else if(m==6)renderL();else if(m==3)renderTopics();else if(m==4)renderI();else renderSaved();if(!swipe)feed.scrollTop=0}
 function days(){dayEl.innerHTML=DAYS.map((d,i)=>`<div class="day ${i==di?"on":""}" data-i="${i}"><b>${d.num}</b>${d.name}</div>`).join("");dayEl.querySelectorAll(".day[data-i]").forEach(e=>e.onclick=()=>{di=+e.dataset.i;days();renderToday()})}
-function item(x,i){return `<button class="it ${ST.read[x[5]]?"read":""}" data-i="${i}"><div class="th" style="background-image:url(${x[4]})"></div><div class="tx">${x[2]}<small>${x[3]}${x[6]?" · "+x[6]:""}</small></div></button>`}
+function item(x,i){return `<button class="it ${ST.read[x[5]]?"read":""}" data-i="${i}"><div class="th" style="background-image:url(${x[4]})"></div><div class="tx"><span class="tg">${x[1]}</span><br>${x[2]}<small>${x[3]}${x[6]?" · "+x[6]:""}</small></div></button>`}
 function openStory(x){ST.read[x[5]]=1;sv();ov.innerHTML=`<button class="back" id="bk">→ رجوع</button><div class="card"><div class="img" style="background-image:url(${x[4]})"><span class="tag">${x[1]}</span></div><div class="body"><h2>${x[2]}</h2><div class="src"><span>${x[3]}</span>${x[6]?`<span class="pub">نُشر ${x[6]}</span>`:""}</div>${x[7]?`<div class="tip"><b>إزاي تستفيد منه:</b> ${x[7]}</div>`:""}${sm(x[8],x[3],x[6],x[5])}<a class="btn" href="${x[5]}" target="_blank">اقرا الخبر</a><button class="sm2 ${ST.saved[x[5]]?"on":""}" id="sv" style="padding:11px">${ST.saved[x[5]]?"★ محفوظ":"☆ احفظ"}</button></div></div>`;ov.className="ov show";ov.scrollTop=0;document.getElementById("bk").onclick=()=>{ov.className="ov";renderToday()};document.getElementById("sv").onclick=e=>{if(ST.saved[x[5]])delete ST.saved[x[5]];else ST.saved[x[5]]={t:x[2],k:"خبر",u:x[5],s:x[3]};sv();e.target.className="sm2"+(ST.saved[x[5]]?" on":"");e.target.textContent=ST.saved[x[5]]?"★ محفوظ":"☆ احفظ"}}
 function renderToday(){const day=DAYS[di];document.getElementById("dt").textContent=day.label;const S=day.stories;let h="";const nread=S.filter(x=>ST.read[x[5]]).length;
-if(day.todo)h+=`<div class="todo"><b>حاجة واحدة تعملها النهارده</b>${day.todo}</div>`;
-h+=`<div class="sec" style="color:#aaa">${S.length} خبر · قريت ${nread}</div>`;
-["السوق","مجالك"].forEach(sec=>{const L=S.map((x,i)=>[x,i]).filter(p=>FIELDS[p[0][0]]==sec);if(L.length)h+=`<div class="sec">${sec} · ${L.length}</div>`+L.map(p=>item(p[0],p[1])).join("")});
-h+=`<div class="endc">${nread>=S.length?"<b>خلصت النهارده ✓</b>":"<b>ده كل حاجة النهارده</b>"}<br>مفيش حاجة تانية تتسحب. روح لـ أفكار بوستات أو تعلّم.</div>`;
-feed.innerHTML=h;feed.querySelectorAll(".it").forEach(b=>b.onclick=()=>openStory(S[+b.dataset.i]))}
+h+=`<div class="fr">${F.map(f=>`<button class="chip ${f[0]==cur?"on":""}" data-f="${f[0]}">${f[1]}</button>`).join("")}</div>`;
+if(day.todo&&cur=="all")h+=`<div class="todo"><b>حاجة واحدة تعملها النهارده</b>${day.todo}</div>`;
+const V=S.map((x,i)=>[x,i]).filter(p=>cur=="all"||p[0][0]==cur);
+h+=`<div class="sec" style="color:#aaa">${cur=="all"?S.length+" خبر":V.length+" خبر في "+F.find(f=>f[0]==cur)[1]} · قريت ${nread} من ${S.length}</div>`;
+if(cur=="all")["السوق","مجالك"].forEach(sec=>{const L=V.filter(p=>FIELDS[p[0][0]]==sec);if(L.length)h+=`<div class="sec">${sec} · ${L.length}</div>`+L.map(p=>item(p[0],p[1])).join("")});else h+=V.map(p=>item(p[0],p[1])).join("")||'<div class="endc">مفيش أخبار في المجال ده النهارده.</div>';
+h+=`<div class="endc">${nread>=S.length?"<b>خلصت النهارده ✓</b>":"<b>ده كل حاجة النهارده</b>"}<br>مفيش حاجة تانية تتسحب. روح لـ أفكار أو تعلّم.</div>`;
+feed.innerHTML=h;feed.querySelectorAll(".it").forEach(b=>b.onclick=()=>openStory(S[+b.dataset.i]));feed.querySelectorAll(".fr .chip").forEach(b=>b.onclick=()=>{cur=b.dataset.f;renderToday()})}
 const TN={ai:"AI",brand:"براندنج",mkt:"تسويق",ent:"ريادة أعمال",inv:"استثمار"};
 function lprog(tp){const L=LIB.filter(x=>x.tp==tp);return[L.filter(x=>ST.done[x.u]).length,L.length]}
 function renderTopics(){document.getElementById("dt").textContent="تعلّم";let h="";const last=ST.last&&LIB.find(x=>x.u==ST.last);if(last)h+=`<button class="tp cont" id="ct"><b>كمّل من حيث وقفت</b><small>${last.t} · ${last.o}</small></button>`;
@@ -104,5 +106,14 @@ function lcard(x){const dn=ST.done[x.u],sd=ST.saved[x.u];return `<div class="lca
 function renderTopic(tp){document.getElementById("dt").textContent=TN[tp];const L=LIB.filter(x=>x.tp==tp);feed.innerHTML=`<button class="back" id="bk">→ كل المواضيع</button>`+L.map(lcard).join("");feed.scrollTop=0;document.getElementById("bk").onclick=renderTopics;feed.querySelectorAll("[data-u]").forEach(a=>a.addEventListener("click",()=>{ST.last=a.dataset.u;sv()}));feed.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{const u=b.dataset.d;if(ST.done[u])delete ST.done[u];else ST.done[u]=1;sv();renderTopic(tp)});feed.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{const u=b.dataset.s,x=LIB.find(y=>y.u==u);if(ST.saved[u])delete ST.saved[u];else ST.saved[u]={t:x.t,k:"تعلّم",u:u,s:x.o};sv();renderTopic(tp)})}
 function renderSaved(){document.getElementById("dt").textContent="محفوظات";const E=Object.values(ST.saved);feed.innerHTML=E.length?E.map(e=>`<a class="it" href="${e.u}" target="_blank" style="text-decoration:none"><div class="tx">${e.t}<small>${e.k} · ${e.s}</small></div></a>`).join("")+'<div class="endc" style="border:0;font-size:12px;opacity:.6">محفوظ على موبايلك بس.</div>':'<div class="endc">لسه ماحفظتش حاجة. اضغط ☆ على أي خبر أو كورس.</div>'}
 const _ri=renderI;renderI=function(){_ri();tr.querySelectorAll(".cp").forEach(b=>{const u=b.closest(".card");});};
+
+function fd(iso){return new Date(iso+"T12:00:00").toLocaleDateString("ar-EG",{day:"numeric",month:"long"})}
+function renderPeople(){document.getElementById("dt").textContent="ناس";const now=Date.now();const R=PEOPLE.filter(p=>p.l&&(now-new Date(p.l.d+"T12:00:00"))<8*864e5).sort((a,b)=>b.l.d.localeCompare(a.l.d));let h=`<div class="fr">${F.map(f=>`<button class="chip ${f[0]==pcur?"on":""}" data-f="${f[0]}">${f[1]}</button>`).join("")}</div>`;
+const ok=p=>pcur=="all"||p.f==pcur;const R2=R.filter(ok);
+h+=`<div class="sec">جديد الأسبوع ده · ${R2.length}</div>`+(R2.map(p=>`<a class="it" href="${p.l.u}" target="_blank" style="text-decoration:none"><div class="tx"><span class="tg">${F.find(f=>f[0]==p.f)[1]}</span><br><span style="direction:ltr;display:block;text-align:right">${esc(p.l.t)}</span><small>${p.n} · ${fd(p.l.d)}</small></div></a>`).join("")||'<div class="endc" style="font-size:13px">مفيش جديد من الناس دول الأسبوع ده.</div>');
+h+=`<div class="sec">كل الناس · ${PEOPLE.filter(ok).length}</div>`+PEOPLE.filter(ok).map(p=>`<div class="lcard"><div class="lb2"><div class="k">${F.find(f=>f[0]==p.f)[1]}</div><div class="t" style="font-size:17px">${p.n}</div><div class="d">${p.w}</div><div class="act">${p.s.map(x=>`<a class="btn go" style="padding:9px;font-size:13px" href="${x.u}" target="_blank">${x.l}</a>`).join("")}</div></div></div>`).join("");
+h+=`<button class="tp" id="old" style="margin-top:6px"><b>بطاقات: ناس نتعلم منهم</b><small>٨ بطاقات بالتفصيل</small></button><div class="endc" style="border:0;font-size:12px;opacity:.6">آخر منشورات من المصادر العامة بتتحدث كل صباح.</div>`;
+feed.innerHTML=h;feed.querySelectorAll(".fr .chip").forEach(b=>b.onclick=()=>{pcur=b.dataset.f;renderPeople()});document.getElementById("old").onclick=()=>{setMode(6);document.getElementById("t2").className="on"}}
+let pcur="all";
 setMode(1);
 </script></body></html>
