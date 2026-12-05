@@ -17,5 +17,8 @@ window.LIB=[
 {tp:"ent",k:"فيديو · TED",t:"How great leaders inspire action",o:"Simon Sinek",img:"y6.jpg",u:"https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action",s:"فكرة «ابدأ بـ ليه». مرتبطة مباشرة بهوية البراند والرسالة."},
 {tp:"inv",k:"فيديو · يوتيوب",t:"How The Economic Machine Works",o:"Ray Dalio",img:"y5.jpg",u:"https://www.youtube.com/watch?v=PHe0bXAIuk0",s:"شرح مبسط لإزاي الاقتصاد بيشتغل: ديون ودورات. أساس قبل أي قرار استثمار."},
 {tp:"inv",k:"خطابات · مجاني",t:"Berkshire Hathaway Shareholder Letters",o:"Warren Buffett",src:"berkshirehathaway.com",u:"https://www.berkshirehathaway.com/letters/letters.html",s:"كل خطابات المساهمين على موقع Berkshire الرسمي. اقرا أحدث خطاب الأول."},
-{"tp": "mkt", "k": "أبحاث · مجاني", "t": "Think with Google", "o": "Google", "src": "thinkwithgoogle.com", "img": "l2.jpg", "u": "https://www.thinkwithgoogle.com/", "s": "أبحاث وأدوات تسويق مجانية من جوجل. تفيد في قراءة سلوك المستهلك بالأرقام مش بالرأي."}
+{"tp": "mkt", "k": "أبحاث · مجاني", "t": "Think with Google", "o": "Google", "src": "thinkwithgoogle.com", "img": "l2.jpg", "u": "https://www.thinkwithgoogle.com/", "s": "أبحاث وأدوات تسويق مجانية من جوجل. تفيد في قراءة سلوك المستهلك بالأرقام مش بالرأي."},
+{"tp": "inv", "k": "بيانات · مجاني", "t": "Our World in Data", "o": "Oxford", "src": "ourworldindata.org", "img": "l3.jpg", "u": "https://ourworldindata.org/", "s": "بيانات مفتوحة عن الاقتصاد والسكان والطاقة برسوم جاهزة. أحسن مصدر لما تحتاج رقم موثوق مش رأي."},
+{"tp": "ai", "k": "مدونة · مجاني", "t": "Hugging Face Blog", "o": "Hugging Face", "src": "huggingface.co", "img": "l4.jpg", "u": "https://huggingface.co/blog", "s": "إصدارات الموديلات المفتوحة وأدواتها، من المصدر اللي بينشرها."},
+{"tp": "brand", "k": "أبحاث · مجاني", "t": "Nielsen Norman Group", "o": "NN/g", "src": "nngroup.com", "img": "l5.jpg", "u": "https://www.nngroup.com/articles/", "s": "أبحاث تجربة المستخدم والقراءة والتصميم بالعين. مفيدة قبل أي تصميم واجهة أو صفحة."}
 ];
