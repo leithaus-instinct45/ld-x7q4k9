@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"ai",k:"دليل · مجاني",t:"Qwen4-35B-A3B على Hugging Face",o:"Alibaba Qwen + Hugging Face",src:"huggingface.co",img:"y9.jpg",u:"https://huggingface.co/blog/qwen4",s:"الموديل المفتوح الجديد: 35 مليار باراميتر و3.8 نشط، سياق مليون توكن، ورخصة Apache-2.0. الصفحة فيها كود التشغيل والتخصيص."},
+{tp:"ai",k:"تقرير · مجاني",t:"Future of Jobs Report 2027",o:"World Economic Forum",src:"weforum.org",img:"y10.jpg",u:"https://www.weforum.org/stories/jobs-and-the-future-of-work/future-of-jobs-2027-new-jobs-emerging-workers-reach",s:"أرقام سوق العمل لحد 2032 من 1500 شركة: 217 مليون وظيفة جديدة مقابل 128 مليون بتختفي، و40% من المهارات هتتغير."},
 {tp:"ai",k:"فيديو · يوتيوب",t:"Intro to Large Language Models",o:"Andrej Karpathy",img:"y1.jpg",u:"https://www.youtube.com/watch?v=zjkBMFhNj_g",s:"محاضرة ساعة بتشرح إيه هو الـ LLM من الأساس. أحسن بداية لو عايز تفهم اللي تحت الغطا."},
 {tp:"ai",k:"كورس · مجاني",t:"Google AI Essentials",o:"Google",src:"grow.google",u:"https://grow.google/ai-essentials/",s:"أساسيات الـ AI وكتابة الـ prompts من جوجل. الصفحة بتوضح تفاصيل الشهادة والتسجيل."},
 {tp:"ai",k:"دليل · مجاني",t:"Prompt engineering overview",o:"Anthropic (Claude docs)",src:"platform.claude.com",u:"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",s:"الدليل الرسمي لكتابة prompts أحسن. مفيد لشغلك مع Claude مباشرة."},
