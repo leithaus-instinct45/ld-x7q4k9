@@ -33,6 +33,11 @@ header{position:relative;z-index:2;padding:16px 18px 6px;display:flex;justify-co
 h2{font-size:19px;line-height:1.55;font-weight:700}
 .src{font-size:12px;opacity:.7}
 .btn{display:block;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--flame),var(--sun));padding:13px;border-radius:16px;font-weight:700;font-size:15px}
+.ab{display:flex;align-items:center;gap:9px;background:#232323;border:1px solid #3a3a3a;border-radius:14px;padding:9px 12px;color:var(--snow);font-family:inherit;font-size:13.5px;font-weight:700;cursor:pointer;width:100%;text-align:right}
+.ab .ic{flex:0 0 22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--flame),var(--sun));display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff;line-height:1}
+.ab.on{border-color:var(--sun);color:var(--sun)}
+.ab.on .ic{background:var(--sun);color:#1a1a1a}
+.ab .tm{margin-inline-start:auto;font-size:11.5px;opacity:.55;font-variant-numeric:tabular-nums;direction:ltr}
 .tip{font-size:13.5px;line-height:1.7;background:rgba(254,144,3,.1);border-inline-start:3px solid var(--sun);padding:8px 12px;border-radius:10px}.tip b{color:var(--sun)}
 .tabs{position:relative;z-index:2;display:flex;gap:8px;padding:4px 18px}.tab{flex:1;padding:9px 4px;border-radius:12px;border:1px solid #333;background:transparent;color:var(--snow);font-family:inherit;font-size:12px;font-weight:700;cursor:pointer}.tab.on{background:var(--flame);border-color:var(--flame)}
 .ph{flex:0 0 170px;width:170px;height:170px;border-radius:50%;align-self:center;border:3px solid var(--flame);box-shadow:0 0 24px rgba(253,54,27,.35);background-size:cover;background-position:center 10%}.cr{font-size:10px;opacity:.45;text-align:center;margin-top:-4px}.lg{flex:0 0 180px;height:180px;border-radius:18px;background-size:cover;background-position:center;background-color:#fff}.dh{font-size:12px;color:var(--sun);margin-top:4px}.lc{overflow-y:auto;padding:18px 18px 22px;gap:11px;display:flex;flex-direction:column;background:linear-gradient(180deg,#1b0c0a,#141414 40%)}.lc::-webkit-scrollbar{display:none}.nm{font-size:22px;font-weight:800;direction:ltr;text-align:right}.og{font-size:12px;opacity:.75;direction:ltr;text-align:right}.og i{font-style:normal;color:var(--sun)}.old{display:inline-block;background:#444;color:#fff;font-size:11px;padding:2px 9px;border-radius:99px;margin-inline-start:8px}.ttl{font-size:13px;opacity:.65;direction:ltr;text-align:right}.idea{font-size:15px;line-height:1.75}.lb{font-size:13.5px;line-height:1.7;background:rgba(254,144,3,.1);border-inline-start:3px solid var(--sun);padding:8px 12px;border-radius:10px}.lb b{color:var(--sun);display:block}.lb.u{background:rgba(253,54,27,.12);border-color:var(--flame)}.lb.u b{color:var(--flame)}
@@ -111,12 +116,33 @@ function renderI(){document.getElementById("dt").textContent="أفكار بوس�
 function renderC(){document.getElementById("dt").textContent="تعلّم";chips.style.display="";chips.innerHTML=TOPICS.map(f=>`<button class="chip ${f[0]==lt?"on":""}" data-f="${f[0]}">${f[1]}</button>`).join("");const L=LIB.filter(x=>lt=="all"||x.tp==lt);tr.innerHTML=L.map(x=>`<div class="card lc">${x.img?`<div class="lg" style="background-image:url(${x.img});background-color:#000"></div>`:`<div class="lg" style="background:linear-gradient(135deg,#9C1112,#FD361B 60%,#FE9003);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:18px;direction:ltr">${x.src||""}</div>`}<div class="og"><i>${x.k}</i></div><div class="nm" style="font-size:19px">${x.t}</div><div class="og">${x.o}</div><div class="idea">${x.s}</div><a class="btn" href="${x.u}" target="_blank">افتح</a></div>`).join("");tr.querySelectorAll(".lg").forEach(e=>e.style.flex="0 0 180px");chips.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{lt=b.dataset.f;renderC()});tr.scrollLeft=0}
 function renderL(){document.getElementById("dt").textContent="ناس نتعلم منهم";tr.innerHTML=LEARN.map((x,i)=>`<div class="card lc"><div class="ph" style="background-image:url(${x.p})"></div><div class="cr">${x.cr}</div><div class="nm">${x.n}</div><div class="og">${x.o}<span class="pub">${x.d}</span>${x.old?`<span class="old">أقدم من شهرين</span>`:""}</div><div class="ttl">${x.t}</div><div class="idea">${x.i}</div><div class="lb"><b>اللي نتعلمه</b>${x.l}</div><div class="lb u"><b>إزاي نستخدمه</b>${x.s}</div>${sm(x.sm,x.o,x.d,x.u)}<a class="btn" href="${x.u}" target="_blank">اقرا المصدر</a></div>`).join("");tr.scrollLeft=0}
 document.getElementById("t1").onclick=()=>setMode(1);document.getElementById("t2").onclick=()=>setMode(2);document.getElementById("t3").onclick=()=>setMode(3);document.getElementById("t4").onclick=()=>setMode(4);
-function render(){const day=DAYS[di];const L=day.stories.filter(x=>cur=="all"||x[0]==cur);
+
+let AVAIL=new Set(),AUD=null,ABTN=null;
+function fmtT(t){if(!isFinite(t)||t<0)t=0;const m=Math.floor(t/60),x=Math.floor(t%60);return m+":"+String(x).padStart(2,"0")}
+function stopAudio(){if(AUD){try{AUD.pause()}catch(e){}try{AUD.currentTime=0}catch(e){}}if(ABTN){ABTN.classList.remove("on");const ic=ABTN.querySelector(".ic"),at=ABTN.querySelector(".at"),tm=ABTN.querySelector(".tm");if(ic)ic.textContent="▶";if(at)at.textContent="اسمع الخبر";if(tm)tm.textContent=""}AUD=null;ABTN=null}
+function playAudio(btn){
+ if(ABTN===btn&&AUD&&!AUD.paused){stopAudio();return}
+ stopAudio();
+ const src=btn.dataset.a;if(!src)return;
+ AUD=new Audio(src);ABTN=btn;
+ btn.classList.add("on");
+ const ic=btn.querySelector(".ic"),at=btn.querySelector(".at"),tm=btn.querySelector(".tm");
+ if(ic)ic.textContent="■";if(at)at.textContent="بيتشغل";
+ const upd=()=>{if(tm&&AUD)tm.textContent=fmtT(AUD.currentTime)+(isFinite(AUD.duration)?" / "+fmtT(AUD.duration):"")};
+ AUD.addEventListener("timeupdate",upd);
+ AUD.addEventListener("loadedmetadata",upd);
+ AUD.addEventListener("ended",()=>{stopAudio()});
+ AUD.addEventListener("error",()=>{stopAudio();if(at)at.textContent="الصوت مش متاح دلوقتي"});
+ const pr=AUD.play();
+ if(pr&&pr.catch)pr.catch(()=>{stopAudio()});
+}
+fetch("audio-index.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(a=>{AVAIL=new Set(Array.isArray(a)?a:[]);render()}).catch(()=>{});
+function render(){stopAudio();const day=DAYS[di];const L=day.stories.filter(x=>cur=="all"||x[0]==cur);
 document.getElementById("dt").textContent=day.label;
 chips.innerHTML=F.map(f=>`<button class="chip ${f[0]==cur?"on":""}" data-f="${f[0]}">${f[1]}</button>`).join("");
-tr.innerHTML=L.map((x,i)=>`<div class="card"><div class="img" style="background-image:url(${x[4]})"><span class="tag">${x[1]}</span><span class="num">${i+1} / ${L.length}</span></div><div class="body"><h2>${x[2]}</h2><div class="src"><span>${x[3]}</span>${x[6]?`<span class="pub">نُشر ${x[6]}</span>`:""}</div>${x[7]?`<div class="tip"><b>إزاي تستفيد منه:</b> ${x[7]}</div>`:""}${sm(x[8],x[3],x[6],x[5])}<a class="btn" href="${x[5]}" target="_blank">اقرا الخبر</a></div></div>`).join("");
+tr.innerHTML=L.map((x,i)=>{const oi=day.stories.indexOf(x)+1;const an="a-"+day.id+"-"+String(oi).padStart(2,"0")+".mp3";const has=AVAIL.has(an);const ab=has?`<button class="ab" data-a="${an}"><span class="ic">▶</span><span class="at">اسمع الخبر</span><span class="tm"></span></button>`:"";return `<div class="card"><div class="img" style="background-image:url(${x[4]})"><span class="tag">${x[1]}</span><span class="num">${i+1} / ${L.length}</span></div><div class="body"><h2>${x[2]}</h2><div class="src"><span>${x[3]}</span>${x[6]?`<span class="pub">نُشر ${x[6]}</span>`:""}</div>${ab}${x[7]?`<div class="tip"><b>إزاي تستفيد منه:</b> ${x[7]}</div>`:""}${sm(x[8],x[3],x[6],x[5])}<a class="btn" href="${x[5]}" target="_blank">اقرا الخبر</a></div></div>`}).join("");
 bars.innerHTML=L.map(()=>'<div class="bar"></div>').join("");tr.scrollLeft=0;prog();
-chips.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cur=b.dataset.f;render()})}
+chips.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cur=b.dataset.f;render()});tr.querySelectorAll(".ab").forEach(b=>b.onclick=()=>playAudio(b))}
 function days(){dayEl.innerHTML=DAYS.map((d,i)=>`<div class="day ${i==di?"on":""}" data-i="${i}"><b>${d.num}</b>${d.name}</div>`).join("")+'<div class="day soon"><b>·</b>الأرشيف بيتبني</div>';dayEl.querySelectorAll(".day[data-i]").forEach(e=>e.onclick=()=>{di=+e.dataset.i;days();render()})}
 function prog(){if(!tr.firstElementChild)return;const w=tr.firstElementChild.getBoundingClientRect().width+12;const i=Math.round(Math.abs(tr.scrollLeft)/w);[...bars.children].forEach((b,j)=>{b.className="bar "+(j<i?"done":j==i?"on":"")})}
 tr.addEventListener("scroll",prog);days();render();
