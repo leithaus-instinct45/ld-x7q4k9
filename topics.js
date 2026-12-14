@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"mkt",k:"موقع · مجاني",t:"Creative Boom",o:"Creative Boom",src:"creativeboom.com",img:"y26.jpg",u:"https://www.creativeboom.com/",s:"أرشيف حملات وأعمال إبداعية بشرح للفكرة والتنفيذ، مفيد قبل ما تكتب بريف أو تقيّم حملة."},
+{tp:"inv",k:"موقع · مجاني",t:"EnterpriseAM",o:"EnterpriseAM",src:"enterpriseam.com",img:"y27.jpg",u:"https://enterpriseam.com/",s:"أخبار الاقتصاد والاستثمار في مصر يوميًا بأرقام وربط بالسياق، مع نسخة عربية."},
 {tp:"ai",k:"موديل مفتوح · مجاني",t:"Molmo 3 على Hugging Face",o:"Ai2",src:"huggingface.co",img:"y23.jpg",u:"https://huggingface.co/allenai",s:"أوزان وكود وبيانات تدريب Molmo 3 مفتوحة بالكامل. مفيد لو بتشتغل على فهم الصور والمسافات أو الروبوتات من غير تكلفة API."},
 {tp:"ai",k:"موقع · مجاني",t:"The Decoder",o:"the-decoder.com",src:"the-decoder.com",img:"y24.jpg",u:"https://the-decoder.com/",s:"تغطية تقنية بتفصيل التوثيق والإصدارات، تفيد لما تحتاج تفاصيل موديل مش عنوان خبر."},
 {tp:"inv",k:"بيانات · مجاني",t:"Wamda: أرقام تمويل الشركات الناشئة",o:"Wamda",src:"wamda.com",img:"y25.jpg",u:"https://www.wamda.com/",s:"أرقام تمويل المنطقة شهر بشهر، وهي المرجع اللي تقارير زي ملخص نوفمبر بتتبني عليه."},
