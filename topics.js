@@ -1,5 +1,8 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"brand",k:"موقع · مجاني",t:"TheIndustry.fashion",o:"TheIndustry",src:"theindustry.fashion",img:"y29.jpg",u:"https://theindustry.fashion/",s:"أخبار التجزئة والأزياء في بريطانيا بتركيز على افتتاح المتاجر واستراتيجية البراندات."},
+{tp:"mkt",k:"موقع · مجاني",t:"Campaign Brief",o:"Campaign Brief",src:"campaignbrief.com",img:"y30.jpg",u:"https://campaignbrief.com/",s:"أرشيف حملات وإعلانات أستراليا ونيوزيلندا بالتفاصيل والتنفيذ والوكالات."},
+{tp:"glob",k:"موقع · مجاني",t:"Inside Retail Asia",o:"Inside Retail",src:"insideretail.asia",img:"y31.jpg",u:"https://insideretail.asia/",s:"أخبار فتح المتاجر والتوسع في آسيا، مفيدة لمتابعة حركة البراندات العالمية في المنطقة."},
 {tp:"mkt",k:"موقع · مجاني",t:"Creative Boom",o:"Creative Boom",src:"creativeboom.com",img:"y26.jpg",u:"https://www.creativeboom.com/",s:"أرشيف حملات وأعمال إبداعية بشرح للفكرة والتنفيذ، مفيد قبل ما تكتب بريف أو تقيّم حملة."},
 {tp:"inv",k:"موقع · مجاني",t:"EnterpriseAM",o:"EnterpriseAM",src:"enterpriseam.com",img:"y27.jpg",u:"https://enterpriseam.com/",s:"أخبار الاقتصاد والاستثمار في مصر يوميًا بأرقام وربط بالسياق، مع نسخة عربية."},
 {tp:"ai",k:"موديل مفتوح · مجاني",t:"Molmo 3 على Hugging Face",o:"Ai2",src:"huggingface.co",img:"y23.jpg",u:"https://huggingface.co/allenai",s:"أوزان وكود وبيانات تدريب Molmo 3 مفتوحة بالكامل. مفيد لو بتشتغل على فهم الصور والمسافات أو الروبوتات من غير تكلفة API."},
