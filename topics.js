@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"موقع · مجاني",t:"EgyptInnovate",o:"EgyptInnovate",src:"egyptinnovate.com",img:"y32.jpg",u:"https://egyptinnovate.com/en",s:"أخبار الشركات الناشئة والتمويل في مصر بالإنجليزي، من مصدر حكومي معني بالابتكار."},
+{tp:"mkt",k:"موقع · مجاني",t:"Campaign Brief Asia",o:"Campaign Brief",src:"campaignbriefasia.com",img:"y33.jpg",u:"https://campaignbriefasia.com/",s:"حملات آسيا بتفاصيل الوكالة والتنفيذ، مفيدة لمتابعة الإعلان في أسواق المنطقة."},
 {tp:"brand",k:"موقع · مجاني",t:"TheIndustry.fashion",o:"TheIndustry",src:"theindustry.fashion",img:"y29.jpg",u:"https://theindustry.fashion/",s:"أخبار التجزئة والأزياء في بريطانيا بتركيز على افتتاح المتاجر واستراتيجية البراندات."},
 {tp:"mkt",k:"موقع · مجاني",t:"Campaign Brief",o:"Campaign Brief",src:"campaignbrief.com",img:"y30.jpg",u:"https://campaignbrief.com/",s:"أرشيف حملات وإعلانات أستراليا ونيوزيلندا بالتفاصيل والتنفيذ والوكالات."},
 {tp:"glob",k:"موقع · مجاني",t:"Inside Retail Asia",o:"Inside Retail",src:"insideretail.asia",img:"y31.jpg",u:"https://insideretail.asia/",s:"أخبار فتح المتاجر والتوسع في آسيا، مفيدة لمتابعة حركة البراندات العالمية في المنطقة."},
