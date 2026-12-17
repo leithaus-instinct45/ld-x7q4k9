@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"ent",k:"موقع · مجاني",t:"TechCabal",o:"TechCabal",src:"techcabal.com",img:"y34.jpg",u:"https://techcabal.com/",s:"أخبار تمويل الشركات الناشئة في أفريقيا بتحليل، مفيد لمتابعة توسع الشركات المصرية في القارة."},
+{tp:"inv",k:"بيانات · مجاني",t:"Wamda",o:"Wamda",src:"wamda.com",img:"y35.jpg",u:"https://www.wamda.com/",s:"تقارير وأرقام تمويل الشركات الناشئة في الشرق الأوسط وشمال أفريقيا، مصدر أساسي لتقارير القطاع."},
 {tp:"inv",k:"موقع · مجاني",t:"EgyptInnovate",o:"EgyptInnovate",src:"egyptinnovate.com",img:"y32.jpg",u:"https://egyptinnovate.com/en",s:"أخبار الشركات الناشئة والتمويل في مصر بالإنجليزي، من مصدر حكومي معني بالابتكار."},
 {tp:"mkt",k:"موقع · مجاني",t:"Campaign Brief Asia",o:"Campaign Brief",src:"campaignbriefasia.com",img:"y33.jpg",u:"https://campaignbriefasia.com/",s:"حملات آسيا بتفاصيل الوكالة والتنفيذ، مفيدة لمتابعة الإعلان في أسواق المنطقة."},
 {tp:"brand",k:"موقع · مجاني",t:"TheIndustry.fashion",o:"TheIndustry",src:"theindustry.fashion",img:"y29.jpg",u:"https://theindustry.fashion/",s:"أخبار التجزئة والأزياء في بريطانيا بتركيز على افتتاح المتاجر واستراتيجية البراندات."},
