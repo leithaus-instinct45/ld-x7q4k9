@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"ai",k:"نشرة · مجاني",t:"e/acc AI Daily",o:"e-acc.ai",src:"e-acc.ai",img:"y36.jpg",u:"https://e-acc.ai/daily/",s:"نشرة يومية بإصدارات الموديلات والأرقام التقنية، مفيدة لمتابعة سريعة لكل اللي نزل في يوم."},
+{tp:"inv",k:"موقع · مجاني",t:"Sada Elbalad English",o:"Sada Elbalad",src:"see.news",img:"y37.jpg",u:"https://see.news/",s:"أخبار الاقتصاد والبورصة المصرية بالإنجليزي بتغطية يومية سريعة للأرقام الرسمية."},
 {tp:"ent",k:"موقع · مجاني",t:"TechCabal",o:"TechCabal",src:"techcabal.com",img:"y34.jpg",u:"https://techcabal.com/",s:"أخبار تمويل الشركات الناشئة في أفريقيا بتحليل، مفيد لمتابعة توسع الشركات المصرية في القارة."},
 {tp:"inv",k:"بيانات · مجاني",t:"Wamda",o:"Wamda",src:"wamda.com",img:"y35.jpg",u:"https://www.wamda.com/",s:"تقارير وأرقام تمويل الشركات الناشئة في الشرق الأوسط وشمال أفريقيا، مصدر أساسي لتقارير القطاع."},
 {tp:"inv",k:"موقع · مجاني",t:"EgyptInnovate",o:"EgyptInnovate",src:"egyptinnovate.com",img:"y32.jpg",u:"https://egyptinnovate.com/en",s:"أخبار الشركات الناشئة والتمويل في مصر بالإنجليزي، من مصدر حكومي معني بالابتكار."},
