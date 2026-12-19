@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"mkt",k:"موقع · مجاني",t:"INSITE OOH",o:"INSITE",src:"insiteooh.com",img:"y38.jpg",u:"https://insiteooh.com/",s:"أرشيف حملات الإعلانات الخارجية في مصر والخليج بالصور، مفيد لمتابعة اللي بيظهر في الشارع فعلًا."},
+{tp:"ent",k:"نشرة · مجاني",t:"Techloy Funding",o:"Techloy",src:"techloy.com",img:"y39.jpg",u:"https://www.techloy.com/",s:"حصاد أسبوعي لتمويلات الشركات الناشئة في أفريقيا والشرق الأوسط بالأرقام والصفقات."},
 {tp:"ai",k:"نشرة · مجاني",t:"e/acc AI Daily",o:"e-acc.ai",src:"e-acc.ai",img:"y36.jpg",u:"https://e-acc.ai/daily/",s:"نشرة يومية بإصدارات الموديلات والأرقام التقنية، مفيدة لمتابعة سريعة لكل اللي نزل في يوم."},
 {tp:"inv",k:"موقع · مجاني",t:"Sada Elbalad English",o:"Sada Elbalad",src:"see.news",img:"y37.jpg",u:"https://see.news/",s:"أخبار الاقتصاد والبورصة المصرية بالإنجليزي بتغطية يومية سريعة للأرقام الرسمية."},
 {tp:"ent",k:"موقع · مجاني",t:"TechCabal",o:"TechCabal",src:"techcabal.com",img:"y34.jpg",u:"https://techcabal.com/",s:"أخبار تمويل الشركات الناشئة في أفريقيا بتحليل، مفيد لمتابعة توسع الشركات المصرية في القارة."},
