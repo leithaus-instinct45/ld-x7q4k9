@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"mkt",k:"موقع · مجاني",t:"Mad About Marketing",o:"MAM",src:"madaboutmarketing.com",img:"y40.jpg",u:"https://madaboutmarketing.com/",s:"تحليل حملات إعلانية جديدة مع الفيلم والقصة، مفيد لمتابعة اللي بيشتغل في الإعلان العالمي."},
+{tp:"biz",k:"موقع · مجاني",t:"Daily News Egypt",o:"DNE",src:"dailynewsegypt.com",img:"y41.jpg",u:"https://dailynewsegypt.com/",s:"أخبار الاقتصاد والاستثمار في مصر بالإنجليزي، تغطية يومية للمشروعات والقرارات."},
 {tp:"mkt",k:"موقع · مجاني",t:"INSITE OOH",o:"INSITE",src:"insiteooh.com",img:"y38.jpg",u:"https://insiteooh.com/",s:"أرشيف حملات الإعلانات الخارجية في مصر والخليج بالصور، مفيد لمتابعة اللي بيظهر في الشارع فعلًا."},
 {tp:"ent",k:"نشرة · مجاني",t:"Techloy Funding",o:"Techloy",src:"techloy.com",img:"y39.jpg",u:"https://www.techloy.com/",s:"حصاد أسبوعي لتمويلات الشركات الناشئة في أفريقيا والشرق الأوسط بالأرقام والصفقات."},
 {tp:"ai",k:"نشرة · مجاني",t:"e/acc AI Daily",o:"e-acc.ai",src:"e-acc.ai",img:"y36.jpg",u:"https://e-acc.ai/daily/",s:"نشرة يومية بإصدارات الموديلات والأرقام التقنية، مفيدة لمتابعة سريعة لكل اللي نزل في يوم."},
