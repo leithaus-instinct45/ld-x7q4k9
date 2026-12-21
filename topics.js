@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"نشرة · مجاني",t:"EnterpriseAM",o:"Enterprise",src:"enterpriseam.com",img:"y42.jpg",u:"https://enterpriseam.com/",s:"نشرة يومية بالاقتصاد المصري بالإنجليزي، بتركز على الأرقام والتصريحات الرسمية."},
+{tp:"mkt",k:"موقع · مجاني",t:"Social Samosa",o:"Samosa",src:"socialsamosa.com",img:"y43.jpg",u:"https://www.socialsamosa.com/",s:"أخبار حملات وإعلانات السوق الهندي، مفيد لمعرفة إزاي البراندات العالمية بتطلق في أسواق جديدة."},
 {tp:"mkt",k:"موقع · مجاني",t:"Mad About Marketing",o:"MAM",src:"madaboutmarketing.com",img:"y40.jpg",u:"https://madaboutmarketing.com/",s:"تحليل حملات إعلانية جديدة مع الفيلم والقصة، مفيد لمتابعة اللي بيشتغل في الإعلان العالمي."},
 {tp:"biz",k:"موقع · مجاني",t:"Daily News Egypt",o:"DNE",src:"dailynewsegypt.com",img:"y41.jpg",u:"https://dailynewsegypt.com/",s:"أخبار الاقتصاد والاستثمار في مصر بالإنجليزي، تغطية يومية للمشروعات والقرارات."},
 {tp:"mkt",k:"موقع · مجاني",t:"INSITE OOH",o:"INSITE",src:"insiteooh.com",img:"y38.jpg",u:"https://insiteooh.com/",s:"أرشيف حملات الإعلانات الخارجية في مصر والخليج بالصور، مفيد لمتابعة اللي بيظهر في الشارع فعلًا."},
