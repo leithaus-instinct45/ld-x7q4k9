@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"موقع · مجاني",t:"Further Africa",o:"Further Africa",src:"furtherafrica.com",img:"y44.jpg",u:"https://furtherafrica.com/",s:"تحليلات اقتصادية عن أفريقيا من تقارير البنك الدولي وصندوق النقد، بأرقام وتوقعات طويلة المدى."},
+{tp:"ai",k:"موقع · مجاني",t:"TechNode",o:"TechNode",src:"technode.com",img:"y45.jpg",u:"https://technode.com/",s:"أخبار التقنية والذكاء الاصطناعي في الصين بالإنجليزي، مفيد لمتابعة الموديلات والشرائح المحلية."},
 {tp:"inv",k:"نشرة · مجاني",t:"EnterpriseAM",o:"Enterprise",src:"enterpriseam.com",img:"y42.jpg",u:"https://enterpriseam.com/",s:"نشرة يومية بالاقتصاد المصري بالإنجليزي، بتركز على الأرقام والتصريحات الرسمية."},
 {tp:"mkt",k:"موقع · مجاني",t:"Social Samosa",o:"Samosa",src:"socialsamosa.com",img:"y43.jpg",u:"https://www.socialsamosa.com/",s:"أخبار حملات وإعلانات السوق الهندي، مفيد لمعرفة إزاي البراندات العالمية بتطلق في أسواق جديدة."},
 {tp:"mkt",k:"موقع · مجاني",t:"Mad About Marketing",o:"MAM",src:"madaboutmarketing.com",img:"y40.jpg",u:"https://madaboutmarketing.com/",s:"تحليل حملات إعلانية جديدة مع الفيلم والقصة، مفيد لمتابعة اللي بيشتغل في الإعلان العالمي."},
