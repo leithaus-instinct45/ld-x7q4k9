@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"موقع · مجاني",t:"Dealroom",o:"Dealroom",src:"dealroom.co",img:"y46.jpg",u:"https://dealroom.co/",s:"بيانات صفقات وتمويلات الشركات في أوروبا والشرق الأوسط، مفيد لمتابعة الطروحات والجولات."},
+{tp:"mkt",k:"موقع · مجاني",t:"MARKETECH APAC",o:"MARKETECH",src:"marketech-apac.com",img:"y47.jpg",u:"https://marketech-apac.com/",s:"أخبار التسويق والحملات في آسيا والمحيط الهادئ، بيغطي براندات عالمية بتدخل أسواق جديدة."},
 {tp:"inv",k:"موقع · مجاني",t:"Further Africa",o:"Further Africa",src:"furtherafrica.com",img:"y44.jpg",u:"https://furtherafrica.com/",s:"تحليلات اقتصادية عن أفريقيا من تقارير البنك الدولي وصندوق النقد، بأرقام وتوقعات طويلة المدى."},
 {tp:"ai",k:"موقع · مجاني",t:"TechNode",o:"TechNode",src:"technode.com",img:"y45.jpg",u:"https://technode.com/",s:"أخبار التقنية والذكاء الاصطناعي في الصين بالإنجليزي، مفيد لمتابعة الموديلات والشرائح المحلية."},
 {tp:"inv",k:"نشرة · مجاني",t:"EnterpriseAM",o:"Enterprise",src:"enterpriseam.com",img:"y42.jpg",u:"https://enterpriseam.com/",s:"نشرة يومية بالاقتصاد المصري بالإنجليزي، بتركز على الأرقام والتصريحات الرسمية."},
