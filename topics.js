@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"موقع · مجاني",t:"Economy Plus",o:"Economy Plus",src:"economyplusme.com",img:"",u:"https://economyplusme.com/",s:"نشرة اقتصادية عربية يومية، بتجمع أخبار الحكومة والبنوك والمشروعات في صفحة واحدة."},
+{tp:"ent",k:"موقع · مجاني",t:"Fintech MENA",o:"Fintech MENA",src:"fintechmena.org",img:"",u:"https://fintechmena.org/",s:"حصر أسبوعي لتمويلات الشركات الناشئة في المنطقة بالصفقات والأرقام والقطاعات."},
 {tp:"inv",k:"موقع · مجاني",t:"Dealroom",o:"Dealroom",src:"dealroom.co",img:"y46.jpg",u:"https://dealroom.co/",s:"بيانات صفقات وتمويلات الشركات في أوروبا والشرق الأوسط، مفيد لمتابعة الطروحات والجولات."},
 {tp:"mkt",k:"موقع · مجاني",t:"MARKETECH APAC",o:"MARKETECH",src:"marketech-apac.com",img:"y47.jpg",u:"https://marketech-apac.com/",s:"أخبار التسويق والحملات في آسيا والمحيط الهادئ، بيغطي براندات عالمية بتدخل أسواق جديدة."},
 {tp:"inv",k:"موقع · مجاني",t:"Further Africa",o:"Further Africa",src:"furtherafrica.com",img:"y44.jpg",u:"https://furtherafrica.com/",s:"تحليلات اقتصادية عن أفريقيا من تقارير البنك الدولي وصندوق النقد، بأرقام وتوقعات طويلة المدى."},
