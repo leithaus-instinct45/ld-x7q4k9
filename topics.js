@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"biz",k:"موقع · مجاني",t:"SEE News",o:"SEE",src:"see.news",img:"y50.jpg",u:"https://see.news/",s:"أخبار مصرية بالإنجليزي بتركيز على الاقتصاد والبورصة والبرامج الحكومية."},
+{tp:"ent",k:"موقع · مجاني",t:"Arageek",o:"Arageek",src:"arageek.com",img:"y51.jpg",u:"https://www.arageek.com/",s:"موقع تقني عربي بيغطي الشركات الناشئة والتمويلات في مصر والمنطقة."},
 {tp:"inv",k:"موقع · مجاني",t:"Economy Plus",o:"Economy Plus",src:"economyplusme.com",img:"",u:"https://economyplusme.com/",s:"نشرة اقتصادية عربية يومية، بتجمع أخبار الحكومة والبنوك والمشروعات في صفحة واحدة."},
 {tp:"ent",k:"موقع · مجاني",t:"Fintech MENA",o:"Fintech MENA",src:"fintechmena.org",img:"",u:"https://fintechmena.org/",s:"حصر أسبوعي لتمويلات الشركات الناشئة في المنطقة بالصفقات والأرقام والقطاعات."},
 {tp:"inv",k:"موقع · مجاني",t:"Dealroom",o:"Dealroom",src:"dealroom.co",img:"y46.jpg",u:"https://dealroom.co/",s:"بيانات صفقات وتمويلات الشركات في أوروبا والشرق الأوسط، مفيد لمتابعة الطروحات والجولات."},
