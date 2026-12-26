@@ -1,5 +1,8 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"mkt",k:"موقع · مجاني",t:"INSITE OOH",o:"INSITE",src:"insiteooh.com",img:"y52.jpg",u:"https://insiteooh.com/",s:"تحليل حملات الأوت دور في القاهرة والخليج، بتنفيذات البيلبوردات وتفاصيلها."},
+{tp:"ai",k:"موقع · مجاني",t:"The Denominator",o:"Denominator",src:"thedenominator.ai",img:"y53.jpg",u:"https://thedenominator.ai/",s:"تغطية اقتصادية لسوق الـAI: مين بيصرف، ومين بيكسب، وتكلفة التشغيل بالأرقام."},
+{tp:"brand",k:"موقع · مجاني",t:"CairoSpots",o:"CairoSpots",src:"cairospots.com",img:"y54.jpg",u:"https://app.cairospots.com/",s:"قصص براندات وكولكشنات مصرية بأسعارها وتفاصيل إطلاقها."},
 {tp:"biz",k:"موقع · مجاني",t:"SEE News",o:"SEE",src:"see.news",img:"y50.jpg",u:"https://see.news/",s:"أخبار مصرية بالإنجليزي بتركيز على الاقتصاد والبورصة والبرامج الحكومية."},
 {tp:"ent",k:"موقع · مجاني",t:"Arageek",o:"Arageek",src:"arageek.com",img:"y51.jpg",u:"https://www.arageek.com/",s:"موقع تقني عربي بيغطي الشركات الناشئة والتمويلات في مصر والمنطقة."},
 {tp:"inv",k:"موقع · مجاني",t:"Economy Plus",o:"Economy Plus",src:"economyplusme.com",img:"",u:"https://economyplusme.com/",s:"نشرة اقتصادية عربية يومية، بتجمع أخبار الحكومة والبنوك والمشروعات في صفحة واحدة."},
