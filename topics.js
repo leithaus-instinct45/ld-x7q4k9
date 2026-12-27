@@ -1,5 +1,8 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"موقع · مجاني",t:"Cairo Mubasher",o:"Cairo Mubasher",src:"cairomubasher.com",img:"y55.jpg",u:"https://www.cairomubasher.com/",s:"أخبار السوق المصري بالعربي: البورصة والدولار والذهب وأذون الخزانة بأرقام يومية."},
+{tp:"mkt",k:"موقع · مجاني",t:"Everything Experiential",o:"EE",src:"everythingexperiential.com",img:"y56.jpg",u:"https://everythingexperiential.com/",s:"تغطية حملات الأوت دور والتجارب التسويقية بتفاصيل التنفيذ والأرقام اللي بنيت عليها."},
+{tp:"ent",k:"موقع · مجاني",t:"Arab News Startups",o:"Arab News",src:"arabnews.com",img:"y57.jpg",u:"https://www.arabnews.com/startups",s:"حصيلة تمويل الشركات الناشئة في المنطقة، بصفقات وأرقام محدثة أسبوعيًا."},
 {tp:"mkt",k:"موقع · مجاني",t:"INSITE OOH",o:"INSITE",src:"insiteooh.com",img:"y52.jpg",u:"https://insiteooh.com/",s:"تحليل حملات الأوت دور في القاهرة والخليج، بتنفيذات البيلبوردات وتفاصيلها."},
 {tp:"ai",k:"موقع · مجاني",t:"The Denominator",o:"Denominator",src:"thedenominator.ai",img:"y53.jpg",u:"https://thedenominator.ai/",s:"تغطية اقتصادية لسوق الـAI: مين بيصرف، ومين بيكسب، وتكلفة التشغيل بالأرقام."},
 {tp:"brand",k:"موقع · مجاني",t:"CairoSpots",o:"CairoSpots",src:"cairospots.com",img:"y54.jpg",u:"https://app.cairospots.com/",s:"قصص براندات وكولكشنات مصرية بأسعارها وتفاصيل إطلاقها."},
