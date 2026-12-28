@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"موقع · مجاني",t:"Elfolos",o:"الفلوس",src:"elfolos.com",img:"y59.jpg",u:"https://elfolos.com/",s:"أسعار الذهب والدولار والبورصة المصرية يوميًا، وإغلاق الجلسة بأرقام تفصيلية."},
+{tp:"mkt",k:"موقع · مجاني",t:"Storyboard18",o:"Storyboard18",src:"storyboard18.com",img:"y60.jpg",u:"https://www.storyboard18.com/",s:"تغطية حملات الإعلان والبراندنج في الهند والخليج بتفاصيل الكرييتف والتنفيذ."},
 {tp:"inv",k:"موقع · مجاني",t:"Cairo Mubasher",o:"Cairo Mubasher",src:"cairomubasher.com",img:"y55.jpg",u:"https://www.cairomubasher.com/",s:"أخبار السوق المصري بالعربي: البورصة والدولار والذهب وأذون الخزانة بأرقام يومية."},
 {tp:"mkt",k:"موقع · مجاني",t:"Everything Experiential",o:"EE",src:"everythingexperiential.com",img:"y56.jpg",u:"https://everythingexperiential.com/",s:"تغطية حملات الأوت دور والتجارب التسويقية بتفاصيل التنفيذ والأرقام اللي بنيت عليها."},
 {tp:"ent",k:"موقع · مجاني",t:"Arab News Startups",o:"Arab News",src:"arabnews.com",img:"y57.jpg",u:"https://www.arabnews.com/startups",s:"حصيلة تمويل الشركات الناشئة في المنطقة، بصفقات وأرقام محدثة أسبوعيًا."},
