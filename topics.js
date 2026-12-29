@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"ent",k:"موقع · مجاني",t:"MEA Tech Watch",o:"MEA Tech Watch",src:"meatechwatch.com",img:"y61.jpg",u:"https://meatechwatch.com/",s:"تغطية تكنولوجيا الشرق الأوسط وأفريقيا: تمويلات وسياسات وشركات ناشئة بأرقام."},
+{tp:"biz",k:"موقع · مجاني",t:"Fast Company Middle East",o:"Fast Company ME",src:"fastcompanyme.com",img:"y62.jpg",u:"https://fastcompanyme.com/",s:"تغطية أعمال وتكنولوجيا في الشرق الأوسط، بتركيز على الشركات الناشئة والتنظيم."},
 {tp:"inv",k:"موقع · مجاني",t:"Elfolos",o:"الفلوس",src:"elfolos.com",img:"y59.jpg",u:"https://elfolos.com/",s:"أسعار الذهب والدولار والبورصة المصرية يوميًا، وإغلاق الجلسة بأرقام تفصيلية."},
 {tp:"mkt",k:"موقع · مجاني",t:"Storyboard18",o:"Storyboard18",src:"storyboard18.com",img:"y60.jpg",u:"https://www.storyboard18.com/",s:"تغطية حملات الإعلان والبراندنج في الهند والخليج بتفاصيل الكرييتف والتنفيذ."},
 {tp:"inv",k:"موقع · مجاني",t:"Cairo Mubasher",o:"Cairo Mubasher",src:"cairomubasher.com",img:"y55.jpg",u:"https://www.cairomubasher.com/",s:"أخبار السوق المصري بالعربي: البورصة والدولار والذهب وأذون الخزانة بأرقام يومية."},
