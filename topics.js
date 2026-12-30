@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"ai",k:"موقع · مجاني",t:"AI Weekly",o:"AI Weekly",src:"aiweekly.co",img:"y63.jpg",u:"https://aiweekly.co/",s:"إصدارات الموديلات المفتوحة وتفاصيلها التقنية، بملخصات قصيرة وروابط للمصدر."},
+{tp:"inv",k:"موقع · مجاني",t:"Radar Misr",o:"Radar",src:"radarmisr.com",img:"y65.jpg",u:"https://radarmisr.com/",s:"أخبار الاقتصاد المصري بالعربي: الدهب والدولار والبورصة في تقرير يومي."},
 {tp:"ent",k:"موقع · مجاني",t:"MEA Tech Watch",o:"MEA Tech Watch",src:"meatechwatch.com",img:"y61.jpg",u:"https://meatechwatch.com/",s:"تغطية تكنولوجيا الشرق الأوسط وأفريقيا: تمويلات وسياسات وشركات ناشئة بأرقام."},
 {tp:"biz",k:"موقع · مجاني",t:"Fast Company Middle East",o:"Fast Company ME",src:"fastcompanyme.com",img:"y62.jpg",u:"https://fastcompanyme.com/",s:"تغطية أعمال وتكنولوجيا في الشرق الأوسط، بتركيز على الشركات الناشئة والتنظيم."},
 {tp:"inv",k:"موقع · مجاني",t:"Elfolos",o:"الفلوس",src:"elfolos.com",img:"y59.jpg",u:"https://elfolos.com/",s:"أسعار الذهب والدولار والبورصة المصرية يوميًا، وإغلاق الجلسة بأرقام تفصيلية."},
