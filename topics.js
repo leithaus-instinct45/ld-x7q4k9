@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"ent",k:"موقع · مجاني",t:"StartupHub",o:"StartupHub",src:"startuphub.today",img:"y68.jpg",u:"https://startuphub.today/",s:"تغطية منظومة الشركات الناشئة في مصر والمنطقة، بأرقام الدعم والتمويل والتأسيس."},
+{tp:"ai",k:"موقع · مجاني",t:"ModelPulse",o:"ModelPulse",src:"news.model.io.vn",img:"y69.jpg",u:"https://news.model.io.vn/",s:"أخبار إصدارات الموديلات بتفاصيل التدريب والتكلفة والأرقام المستقلة."},
 {tp:"inv",k:"موقع · مجاني",t:"Fifty Degrees",o:"Fifty Degrees",src:"fifty.degree",img:"y66.jpg",u:"https://fifty.degree/",s:"تحليل أرقام التمويل والصفقات في مصر والمنطقة، بمقارنة المنهجيات مش الأرقام بس."},
 {tp:"ai",k:"موقع · مجاني",t:"TrustTheBench",o:"TrustTheBench",src:"trustthebench.com",img:"y67.jpg",u:"https://trustthebench.com/",s:"أخبار الموديلات المفتوحة بدرجات مستقلة وتفاصيل التدريب والرخص."},
 {tp:"ai",k:"موقع · مجاني",t:"AI Weekly",o:"AI Weekly",src:"aiweekly.co",img:"y63.jpg",u:"https://aiweekly.co/",s:"إصدارات الموديلات المفتوحة وتفاصيلها التقنية، بملخصات قصيرة وروابط للمصدر."},
