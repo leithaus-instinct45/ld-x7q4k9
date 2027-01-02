@@ -1,5 +1,7 @@
 window.TOPICS=[["all","الكل"],["ai","AI"],["brand","براندنج"],["mkt","تسويق"],["ent","ريادة أعمال"],["inv","استثمار"]];
 window.LIB=[
+{tp:"inv",k:"موقع · مجاني",t:"Investor Egypt",o:"Investor Egypt",src:"en.investoregy.com",img:"y70.jpg",u:"https://en.investoregy.com/",s:"أخبار تمويل المشروعات الصغيرة والاتفاقيات الحكومية بأرقامها وقيمها."},
+{tp:"inv",k:"موقع · مجاني",t:"Mining Focus Africa",o:"Mining Focus Africa",src:"miningfocusafrica.com",img:"y71.jpg",u:"https://miningfocusafrica.com/",s:"صفقات التعدين والتنقيب في أفريقيا، بمعلومات الرخص والبلوكات والشركات."},
 {tp:"ent",k:"موقع · مجاني",t:"StartupHub",o:"StartupHub",src:"startuphub.today",img:"y68.jpg",u:"https://startuphub.today/",s:"تغطية منظومة الشركات الناشئة في مصر والمنطقة، بأرقام الدعم والتمويل والتأسيس."},
 {tp:"ai",k:"موقع · مجاني",t:"ModelPulse",o:"ModelPulse",src:"news.model.io.vn",img:"y69.jpg",u:"https://news.model.io.vn/",s:"أخبار إصدارات الموديلات بتفاصيل التدريب والتكلفة والأرقام المستقلة."},
 {tp:"inv",k:"موقع · مجاني",t:"Fifty Degrees",o:"Fifty Degrees",src:"fifty.degree",img:"y66.jpg",u:"https://fifty.degree/",s:"تحليل أرقام التمويل والصفقات في مصر والمنطقة، بمقارنة المنهجيات مش الأرقام بس."},
